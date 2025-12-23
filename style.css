@@ -1,0 +1,12 @@
+body {
+  background-color: #f5fff5;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  color: #2e7d32;
+}
+
+footer {
+  border-top: 1px solid #ccc;
+}
